@@ -37,13 +37,26 @@ a { text-decoration: none; color: inherit; }
   backdrop-filter: blur(14px);
   box-shadow: 0 8px 24px rgba(0,0,0,.06);
 }
-.brand { display: flex; align-items: center; gap: 12px; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+}
+
 .brand img {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: left center;
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1;
 }
 .brand strong {
   display: block;
@@ -326,4 +339,22 @@ footer p { color: rgba(255,255,255,.78); }
   .booking-form { grid-template-columns: 1fr; }
   .final-cta img { min-height: 280px; }
   .float-whatsapp { width: 56px; height: 56px; }
+  .brand {
+  min-width: auto;
+  gap: 8px;
+}
+
+.brand img {
+  width: 42px;
+  height: 42px;
+}
+
+.brand strong {
+  font-size: 17px;
+}
+
+.brand span {
+  font-size: 9px;
+  letter-spacing: 3px;
+}
 }
