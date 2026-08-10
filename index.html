@@ -4,21 +4,101 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pousada Recanto Verde | Hospedagem em Almenara - MG</title>
-      <meta name="description" content="Hospedagem confortável em Almenara-MG. Quartos climatizados, café da manhã incluso, excelente atendimento e localização privilegiada.">
+    <meta
+      name="description"
+      content="Hospedagem confortável em Almenara-MG. Quartos climatizados, café da manhã incluso, excelente atendimento e localização privilegiada."
+    />
+    <link rel="canonical" href="https://recanto-verde-site.vercel.app/" />
+
+    <!-- Open Graph / WhatsApp / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Pousada Recanto Verde" />
+    <meta
+      property="og:title"
+      content="Pousada Recanto Verde | Hospedagem em Almenara - MG"
+    />
+    <meta
+      property="og:description"
+      content="Hospedagem confortável em Almenara-MG. Quartos climatizados, café da manhã incluso, excelente atendimento e localização privilegiada."
+    />
+    <meta
+      property="og:image"
+      content="https://recanto-verde-site.vercel.app/images/fachada.jpeg"
+    />
+    <meta property="og:url" content="https://recanto-verde-site.vercel.app/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Pousada Recanto Verde | Hospedagem em Almenara - MG"
+    />
+    <meta
+      name="twitter:description"
+      content="Hospedagem confortável em Almenara-MG. Quartos climatizados, café da manhã incluso, excelente atendimento."
+    />
+    <meta
+      name="twitter:image"
+      content="https://recanto-verde-site.vercel.app/images/fachada.jpeg"
+    />
+
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/png" href="images/Favicon_REcantoverde2.png" />
+    <link rel="apple-touch-icon" href="images/Favicon_REcantoverde2.png" />
+
+    <!-- Dados estruturados para o Google (LocalBusiness / Lodging) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "Pousada Recanto Verde",
+        "image": "https://recanto-verde-site.vercel.app/images/fachada.jpeg",
+        "url": "https://recanto-verde-site.vercel.app/",
+        "telephone": "+5533984233922",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Alberto Viana Abreu, nº 285, Bairro Cidade Verde",
+          "addressLocality": "Almenara",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "100"
+        }
+      }
+    </script>
   </head>
+
   <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
     <header class="header" id="topo">
       <a class="brand" href="#topo" aria-label="Recanto Verde Pousada">
-        <img src="images/Favicon_REcantoverde2.png" alt="Logo Recanto Verde Pousada"/>
+        <img
+          src="images/Favicon_REcantoverde2.png"
+          alt="Logo Recanto Verde Pousada"
+          width="40"
+          height="40"
+        />
         <div class="brand-text">
           <strong>Recanto Verde</strong>
           <span>Pousada</span>
         </div>
       </a>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        ☰
+      </button>
 
       <nav class="nav" id="navMenu">
         <a href="#pousada">A Pousada</a>
@@ -31,14 +111,15 @@
 
       <a
         class="btn btn-small"
-        href="https://wa.me/5533984233922?text=Olá! Gostaria de consultar disponibilidade na Pousada Recanto Verde."
+        href="https://wa.me/5533984233922?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20na%20Pousada%20Recanto%20Verde."
         target="_blank"
+        rel="noopener noreferrer"
       >
         Reservar agora
       </a>
     </header>
 
-    <main>
+    <main id="conteudo">
       <section class="hero">
         <div class="hero-overlay"></div>
         <div class="hero-content">
@@ -55,6 +136,7 @@
               class="btn btn-outline"
               href="https://www.google.com/maps/search/?api=1&query=Hotel+Pousada+Recanto+Verde+Almenara+MG"
               target="_blank"
+              rel="noopener noreferrer"
               >Como chegar</a
             >
           </div>
@@ -94,6 +176,7 @@
           <img
             src="images/recepcao.jpeg"
             alt="Recepção da Pousada Recanto Verde"
+            loading="lazy"
           />
         </div>
       </section>
@@ -107,12 +190,12 @@
             hóspedes a trabalho, passeio ou descanso.
           </p>
         </div>
-
         <div class="gallery-grid rooms">
           <article class="gallery-card large">
             <img
               src="images/quarto-2.jpeg"
               alt="Quarto com cama de casal e ar-condicionado"
+              loading="lazy"
             />
             <div>
               <strong>Quarto climatizado</strong
@@ -123,6 +206,7 @@
             <img
               src="images/quarto-1.jpeg"
               alt="Quarto confortável da pousada"
+              loading="lazy"
             />
             <div>
               <strong>Cama confortável</strong
@@ -133,13 +217,18 @@
             <img
               src="images/banheiro.jpeg"
               alt="Banheiro privativo da pousada"
+              loading="lazy"
             />
             <div>
               <strong>Banheiro privativo</strong><span>Limpo e funcional</span>
             </div>
           </article>
           <article class="gallery-card">
-            <img src="images/entrada.jpeg" alt="Entrada da pousada" />
+            <img
+              src="images/entrada.jpeg"
+              alt="Entrada da pousada"
+              loading="lazy"
+            />
             <div>
               <strong>Entrada organizada</strong
               ><span>Ambiente seguro e acolhedor</span>
@@ -161,14 +250,17 @@
           <img
             src="images/cafe-1.jpeg"
             alt="Mesa de café da manhã com bebidas e frutas"
+            loading="lazy"
           />
           <img
             src="images/cafe-2.jpeg"
             alt="Mesa de café da manhã com pães e bolos"
+            loading="lazy"
           />
           <img
             src="images/cafe-3.jpeg"
             alt="Opções do café da manhã da pousada"
+            loading="lazy"
           />
         </div>
       </section>
@@ -255,6 +347,7 @@
           class="google-btn"
           href="https://www.google.com/maps/place/Hotel+Pousada+Recanto+Verde"
           target="_blank"
+          rel="noopener noreferrer"
           >Ver mais avaliações no Google</a
         >
       </section>
@@ -265,13 +358,20 @@
           <h2>Consultar disponibilidade pelo WhatsApp</h2>
           <p>
             Preencha os dados abaixo e envie uma mensagem pronta para a pousada.
+            Seus dados são usados apenas para montar essa mensagem — nada fica
+            armazenado neste site.
           </p>
         </div>
-
-        <form id="bookingForm" class="booking-form">
+        <form id="bookingForm" class="booking-form" novalidate>
           <label
             >Nome
-            <input type="text" id="nome" placeholder="Seu nome" required />
+            <input
+              type="text"
+              id="nome"
+              placeholder="Seu nome"
+              maxlength="80"
+              required
+            />
           </label>
           <label
             >Quantidade de hóspedes
@@ -279,6 +379,7 @@
               type="number"
               id="hospedes"
               min="1"
+              max="20"
               placeholder="Ex: 2"
               required
             />
@@ -291,6 +392,12 @@
             >Data de saída
             <input type="date" id="saida" required />
           </label>
+          <p
+            id="formError"
+            class="form-error"
+            role="alert"
+            aria-live="polite"
+          ></p>
           <button class="btn" type="submit">Enviar consulta no WhatsApp</button>
         </form>
       </section>
@@ -306,6 +413,7 @@
             class="btn"
             href="https://www.google.com/maps/search/?api=1&query=Rua+Alberto+Viana+Abreu+285+Cidade+Verde+Almenara+MG"
             target="_blank"
+            rel="noopener noreferrer"
             >Abrir rota no Google Maps</a
           >
         </div>
@@ -315,16 +423,20 @@
             width="100%"
             height="360"
             style="border: 0"
-            allowfullscreen=""
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
-          >
-          </iframe>
+            title="Mapa de localização da Pousada Recanto Verde"
+            sandbox="allow-scripts allow-same-origin allow-popups"
+          ></iframe>
         </div>
       </section>
 
       <section class="final-cta">
-        <img src="images/fachada.jpeg" alt="Fachada da Pousada Recanto Verde" />
+        <img
+          src="images/fachada.jpeg"
+          alt="Fachada da Pousada Recanto Verde"
+          loading="lazy"
+        />
         <div>
           <span class="eyebrow">Fale conosco</span>
           <h2>Pronto para reservar sua estadia?</h2>
@@ -334,8 +446,9 @@
           </p>
           <a
             class="btn"
-            href="https://wa.me/5533984233922?text=Olá! Gostaria de fazer uma reserva na Pousada Recanto Verde."
+            href="https://wa.me/5533984233922?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20reserva%20na%20Pousada%20Recanto%20Verde."
             target="_blank"
+            rel="noopener noreferrer"
             >Chamar no WhatsApp</a
           >
         </div>
@@ -344,8 +457,9 @@
 
     <a
       class="float-whatsapp"
-      href="https://wa.me/5533984233922?text=Olá! Gostaria de verificar disponibilidade na Pousada Recanto Verde."
+      href="https://wa.me/5533984233922?text=Ol%C3%A1!%20Gostaria%20de%20verificar%20disponibilidade%20na%20Pousada%20Recanto%20Verde."
       target="_blank"
+      rel="noopener noreferrer"
       aria-label="Chamar no WhatsApp"
       >💬</a
     >
@@ -355,6 +469,6 @@
       <p>(33) 98423-3922 • @recantoverde.pousada</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
